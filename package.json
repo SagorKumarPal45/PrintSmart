@@ -1,0 +1,45 @@
+{
+  "name": "printsmart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PrintSmart — Lightweight Privacy-First Smart PDF Printing Optimization Platform",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "dev:all": "concurrently -k -n UI,API -c cyan,green \"npm run dev\" \"npm run server\"",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "benchmark": "npx tsx tests/benchmark.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-virtual": "^3.13.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.475.0",
+    "mysql2": "^3.12.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.8",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.10",
+    "@vitejs/plugin-react": "^4.3.4",
+    "canvas": "^3.1.0",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}

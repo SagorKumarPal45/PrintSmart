@@ -1,0 +1,22 @@
+{
+  "name": "PrintSmart — Smart PDF Print Optimizer",
+  "short_name": "PrintSmart",
+  "description": "Smart Printing. Less Cost. Zero Hassle. Privacy-first local PDF color vs B&W splitter and cost calculator.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#083b6e",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
